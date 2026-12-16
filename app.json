@@ -41,6 +41,15 @@
         "description": "A Pyrogram v2 String Session from @BRANDEDSTRINGSESSION_BOT on Telegram.",
         "value": "",
         "required": true
+      }, "SHRUTI_API_URL": {
+        "description": "Download API url. Leave it as it is.",
+        "value": "https://api.shrutibots.in",
+        "required": true
+      },
+      "SHRUTI_API_KEY": {
+        "description": "Get your API key from https://dash.shrutibots.in",
+        "value": "",
+        "required": true
       },
       "HEROKU_API_KEY": {
         "description": "Your Heroku account's API key",
